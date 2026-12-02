@@ -1,25 +1,25 @@
 class TangentShared < Formula
   desc "The tangent-shared application"
   homepage "https://github.com/EthanBlackburn/tangent"
-  version "0.3.8"
+  version "0.4.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/EthanBlackburn/tangent/releases/download/v0.3.8/tangent-shared-aarch64-apple-darwin.tar.xz"
-      sha256 "6c1738cd9db12f2004ed291255c9b2373ba3c9a4b5262d26a9a4a4addb0fe7a4"
+      url "https://github.com/EthanBlackburn/tangent/releases/download/v0.4.0/tangent-shared-aarch64-apple-darwin.tar.xz"
+      sha256 "5770085656906907b4be6195795b5af62f6b7eb98dcf15eeb4950ac08d9c88b7"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/EthanBlackburn/tangent/releases/download/v0.3.8/tangent-shared-x86_64-apple-darwin.tar.xz"
-      sha256 "5068cc1f4fc50941e7ab2f96b4b73fc17d7a1dcaae8fdc58ee3c0c4d553eec31"
+      url "https://github.com/EthanBlackburn/tangent/releases/download/v0.4.0/tangent-shared-x86_64-apple-darwin.tar.xz"
+      sha256 "ed57d6332891ccee4d0794dd0b7b5bf9b88222948950643a41729204ef324c91"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/EthanBlackburn/tangent/releases/download/v0.3.8/tangent-shared-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "4bb6cf35dd3dd982addff92a38da39bb317a417877ceb34784d9faaeb5ab83ed"
+      url "https://github.com/EthanBlackburn/tangent/releases/download/v0.4.0/tangent-shared-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "581b34e5f513f8670051010ed999cc019577988f1589c124507ca6eb93fb8168"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/EthanBlackburn/tangent/releases/download/v0.3.8/tangent-shared-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "5f4ed6fba19c86f08c1732e54236dc92b0d07634d8749473f3c206a46f7d0fce"
+      url "https://github.com/EthanBlackburn/tangent/releases/download/v0.4.0/tangent-shared-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "6a997837c92ed880cb84c621b6339c6e9b3db1693b3174b96ed5afd3fab4246a"
     end
   end
 
