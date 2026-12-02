@@ -1,25 +1,25 @@
 class TangentRuntime < Formula
   desc "The tangent-runtime application"
   homepage "https://github.com/EthanBlackburn/tangent"
-  version "0.3.8"
+  version "0.4.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/EthanBlackburn/tangent/releases/download/v0.3.8/tangent-runtime-aarch64-apple-darwin.tar.xz"
-      sha256 "25c01c8620daae62aa730cb9362770f86c579d2d4e87f53770260b87206dcdc4"
+      url "https://github.com/EthanBlackburn/tangent/releases/download/v0.4.0/tangent-runtime-aarch64-apple-darwin.tar.xz"
+      sha256 "36aea910bfb579eb3e65a359750cf89cc8dae52e3dd830b55808cc65e3ea8f53"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/EthanBlackburn/tangent/releases/download/v0.3.8/tangent-runtime-x86_64-apple-darwin.tar.xz"
-      sha256 "41e968e4b35978b924ae2e67768c83e47d433f8a891ecefe8fa14adccdd92728"
+      url "https://github.com/EthanBlackburn/tangent/releases/download/v0.4.0/tangent-runtime-x86_64-apple-darwin.tar.xz"
+      sha256 "de3bb885cc597161fd5d13c45b379f3c6e49ea8482bdfe2a39b331fd421b74dd"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/EthanBlackburn/tangent/releases/download/v0.3.8/tangent-runtime-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "83969a3cb5f2f0f5e68ad003b68ceb6b036138f2e78f0a66400dac73c598379a"
+      url "https://github.com/EthanBlackburn/tangent/releases/download/v0.4.0/tangent-runtime-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "a86ec0e84197873e9b96e432cdc64e3cccd7f6fb35e7aaf00ebec070e17e0e44"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/EthanBlackburn/tangent/releases/download/v0.3.8/tangent-runtime-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "c5cb7256e29e3494a62e9399d8a13148e3af20df4dc5d713bf89e9c42ec6bc33"
+      url "https://github.com/EthanBlackburn/tangent/releases/download/v0.4.0/tangent-runtime-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "0cc9420a288e809db20239082e681b9fd447bcc3112000448c9045a1e1a84984"
     end
   end
 
