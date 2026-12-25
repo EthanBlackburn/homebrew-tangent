@@ -1,6 +1,6 @@
 cask "tangent" do
-  version "0.5.1"
-  sha256 "9152f985575d1e8b76ae95d8fa3b0248730e7d7d225f8bd29a3af0bc06bc365b"
+  version "0.6.0"
+  sha256 "8df17d040e66ea738c5e861c9062a3b8b137754eb4c4e45edc13cef4b6c00974"
 
   url "https://github.com/EthanBlackburn/tangent/releases/download/v#{version}/Tangent.dmg"
   name "Tangent"
