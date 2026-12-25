@@ -1,25 +1,25 @@
 class CompileWasm < Formula
   desc "The compile-wasm application"
   homepage "https://github.com/EthanBlackburn/tangent"
-  version "0.5.1"
+  version "0.6.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/EthanBlackburn/tangent/releases/download/v0.5.1/compile-wasm-aarch64-apple-darwin.tar.xz"
-      sha256 "fcc8e39d2e6d1bc2ced22a7b1f82782d5955878edd4790487a2a6c6cc541c2a3"
+      url "https://github.com/EthanBlackburn/tangent/releases/download/v0.6.0/compile-wasm-aarch64-apple-darwin.tar.xz"
+      sha256 "1dd8aa8256f7148439202438b6c3185235f77f7a64523f33ebe7f1dc69abace4"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/EthanBlackburn/tangent/releases/download/v0.5.1/compile-wasm-x86_64-apple-darwin.tar.xz"
-      sha256 "07cb08eb055501ed264c2c04fc357dc6d26ead61b42cdffb49c6c7fab21e0df5"
+      url "https://github.com/EthanBlackburn/tangent/releases/download/v0.6.0/compile-wasm-x86_64-apple-darwin.tar.xz"
+      sha256 "fe7f6a93e10e7d5ca3791f4accd58d626ae11ec02c418586e6c37cf5229398ff"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/EthanBlackburn/tangent/releases/download/v0.5.1/compile-wasm-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "364c6721c037a8195192b8d246a763b3d2ee21c782c47540e7c24fb069e61bb4"
+      url "https://github.com/EthanBlackburn/tangent/releases/download/v0.6.0/compile-wasm-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "fe02fb27b57cc565b7bef10fdf4feaa60e81e38d3a25e0d8918d2a2800b63f09"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/EthanBlackburn/tangent/releases/download/v0.5.1/compile-wasm-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "fa84e05bbfb703a5d1e03e29b6e23ac8e4c5ab3fda20f627f84b2e596d40a608"
+      url "https://github.com/EthanBlackburn/tangent/releases/download/v0.6.0/compile-wasm-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "3be98249d897a063168524f3b31dd0789a96d6038b83546de3c15a1ad2d18334"
     end
   end
 
